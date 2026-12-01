@@ -38,6 +38,9 @@ dnf install -y --setopt=install_weak_deps=False \
   zsh-syntax-highlighting \
   zsh \
   gcc \
+  clang \
+  lld \
+  llvm \
   git \
   git-crypt \
   openssl \
