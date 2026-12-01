@@ -1,0 +1,32 @@
+[
+  {
+    "scope": "pick",
+    "name": "python",
+    "command": "python",
+    "description": "High-level, general-purpose programming language",
+    "repo_url": "https://github.com/python/cpython",
+    "licence": "PSF-2.0",
+    "packageManager": "mise",
+    "category": "language"
+  },
+  {
+    "scope": "check",
+    "name": "uv",
+    "command": "uv",
+    "description": "Extremely fast Python package and project manager",
+    "repo_url": "https://github.com/astral-sh/uv",
+    "licence": "MIT OR Apache-2.0",
+    "packageManager": "mise",
+    "category": "language"
+  },
+  {
+    "scope": "check",
+    "name": "ruff",
+    "command": "ruff",
+    "description": "Extremely fast Python linter and formatter",
+    "repo_url": "https://github.com/astral-sh/ruff",
+    "licence": "MIT",
+    "packageManager": "mise",
+    "category": "formatter"
+  }
+]
