@@ -10,7 +10,7 @@ source /nvil/core/utils/feats.require.sh
 mise use -g opencode
 
 # Clean caches
-mise prune && mise cache clean
+mise prune --yes && mise cache clean
 
 # Re-export mise PATH
 eval "$(~/.local/bin/mise activate bash)" # Reactivate mise for usage

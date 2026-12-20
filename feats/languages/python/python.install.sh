@@ -14,7 +14,7 @@ mise use -g ruff@latest
 
 # Clean caches to reduce image size
 pip cache purge || true
-mise prune && mise cache clean
+mise prune --yes && mise cache clean
 
 # Helix language config
 cat >> ~/.config/helix/languages.toml << 'EOF'

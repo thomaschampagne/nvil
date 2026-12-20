@@ -39,7 +39,7 @@ set -eo pipefail
 source /nvil/core/utils/feats.require.sh
 mise use -g toolname@latest
 # Clean caches (critical for image size depending on package manager used):
-mise prune && mise cache clean
+mise prune --yes && mise cache clean
 brew autoremove && brew cleanup --prune=all
 pnpm cache delete  # for Node tools
 go clean -cache -modcache -testcache   # for Go tools

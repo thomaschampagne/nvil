@@ -27,7 +27,7 @@ cargo install cargo-xwin --locked
 
 # Clean caches to reduce image size
 rm -rf "${CARGO_HOME:-$HOME/.cargo}/registry" "${CARGO_HOME:-$HOME/.cargo}/git"
-mise prune && mise cache clean
+mise prune --yes && mise cache clean
 
 # Helix language config
 cat >> ~/.config/helix/languages.toml << 'EOF'

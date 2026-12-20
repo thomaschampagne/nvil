@@ -80,7 +80,7 @@ tldr --update
 
 # Cleaning
 mise reshim
-mise prune
+mise prune --yes
 mise cache clean
 pnpm cache delete
 brew autoremove
