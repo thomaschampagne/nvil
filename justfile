@@ -28,7 +28,9 @@ connect: init-env start-runtime
   podman compose -f {{compose_file}} exec {{service}} zsh -ic zellij
 
 start-runtime:
-	@if podman machine list | grep -q "Currently running"; then \
+	@if [ "{{os()}}" = "linux" ]; then \
+		echo "Linux: Podman runs natively, no machine needed"; \
+	elif podman machine list | grep -q "Currently running"; then \
 		echo "Podman machine already started"; \
 	else \
 		echo "Starting Podman machine..."; \
