@@ -61,7 +61,8 @@ dnf install -y --setopt=install_weak_deps=False \
   jq \
   yq \
   btop \
-  fastfetch
+  fastfetch \
+  dropbear
 
 echo "Removing unnecessary packages..."
 dnf autoremove -y

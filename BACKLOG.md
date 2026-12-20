@@ -44,7 +44,7 @@
 
 ## System
 
-- [ ] Add ssh server access with dropbear @P2 ? Others?
+- [x] Add ssh server access with dropbear @P2 ? Others?
 
 ## Helix Editor
 

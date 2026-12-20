@@ -42,6 +42,7 @@ ENV NVIL_USER=${NVIL_USER} \
   NVIL_VERSION=${OCI_VERSION} \
   NVIL_FLAVOR=${NVIL_FLAVOR} \
   NVIL_OMP_THEME=${NVIL_OMP_THEME} \
+  NVIL_SSH_ENABLED="true" \
   TZ="Europe/Paris" \
   TERM="xterm-256color" \
   COLORTERM="truecolor" \
@@ -93,5 +94,7 @@ WORKDIR ${NVIL_WORKSPACE_DIR}
 
 # Force default user instead of root
 USER ${NVIL_USER}
+
+EXPOSE 2222
 
 ENTRYPOINT ["/sbin/tini", "--", "/nvil/core/cmd/entrypoint.sh"]
