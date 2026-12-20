@@ -33,6 +33,9 @@ COPY --parents --chown=${NVIL_USER}:${NVIL_USER} ./feats/languages/golang /nvil/
 # Python Language
 COPY --parents --chown=${NVIL_USER}:${NVIL_USER} ./feats/languages/python /nvil/.tmp/
 
+# Rust Language
+COPY --parents --chown=${NVIL_USER}:${NVIL_USER} ./feats/languages/rust /nvil/.tmp/
+
 # Dockerfile
 COPY --parents --chown=${NVIL_USER}:${NVIL_USER} ./feats/languages/dockerfile /nvil/.tmp/
 

@@ -1,0 +1,32 @@
+[
+  {
+    "scope": "pick",
+    "name": "rust",
+    "command": "rustc",
+    "description": "Systems programming language focused on safety, speed and concurrency",
+    "repo_url": "https://github.com/rust-lang/rust",
+    "licence": "MIT OR Apache-2.0",
+    "packageManager": "mise",
+    "category": "language"
+  },
+  {
+    "scope": "check",
+    "name": "rust-analyzer",
+    "command": "rust-analyzer",
+    "description": "Rust language server",
+    "repo_url": "https://github.com/rust-lang/rust-analyzer",
+    "licence": "MIT OR Apache-2.0",
+    "packageManager": "mise",
+    "category": "language-server"
+  },
+  {
+    "scope": "check",
+    "name": "rustfmt",
+    "command": "rustfmt",
+    "description": "Rust code formatter",
+    "repo_url": "https://github.com/rust-lang/rustfmt",
+    "licence": "MIT OR Apache-2.0",
+    "packageManager": "rustup",
+    "category": "formatter"
+  }
+]
