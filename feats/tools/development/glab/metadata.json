@@ -1,0 +1,12 @@
+[
+  {
+    "scope": "pick",
+    "name": "glab",
+    "command": "glab",
+    "description": "GitLab's official command line tool",
+    "repo_url": "https://gitlab.com/gitlab-org/cli",
+    "licence": "MIT",
+    "packageManager": "mise",
+    "category": "development"
+  }
+]
