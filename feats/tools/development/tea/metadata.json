@@ -1,0 +1,12 @@
+[
+  {
+    "scope": "pick",
+    "name": "tea",
+    "command": "tea",
+    "description": "Gitea and Forgejo (incl. Codeberg) command line tool",
+    "repo_url": "https://gitea.com/gitea/tea",
+    "licence": "MIT",
+    "packageManager": "go",
+    "category": "development"
+  }
+]
