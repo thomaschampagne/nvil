@@ -1,0 +1,12 @@
+[
+  {
+    "scope": "pick",
+    "name": "gh",
+    "command": "gh",
+    "description": "GitHub's official command line tool",
+    "repo_url": "https://github.com/cli/cli",
+    "licence": "MIT",
+    "packageManager": "mise",
+    "category": "development"
+  }
+]
