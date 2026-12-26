@@ -41,7 +41,7 @@ if [ "${NVIL_SSH_ENABLED:-true}" = "true" ] && command -v dropbear > /dev/null; 
         fi
     fi
     if [ -r "$ssh_host_key" ]; then
-        dropbear -E -s -w "${dropbear_args[@]}" -p "${NVIL_SSH_PORT:-2222}" -r "$ssh_host_key" \
+        dropbear -s -w "${dropbear_args[@]}" -p "${NVIL_SSH_PORT:-2222}" -r "$ssh_host_key" \
             || echo "dropbear: failed to start on port ${NVIL_SSH_PORT:-2222}" >&2
     fi
 fi
