@@ -244,7 +244,7 @@ nvil --list
 | core   | development     | [gcc](https://gcc.gnu.org/)    | 16.2.1          | GNU compiler collection                                                | GPL-3.0         | dnf        |
 | core   | development     | [git](https://github.com/git/git) | 2.98.0          | Distributed version control system                                     | GPL-2.0         | dnf        |
 | core   | development     | [helix](https://github.com/helix-editor/helix) | 25.07.1         | Post-modern modal text editor                                          | MPL-2.0         | mise       |
-| core   | development     | [lazygit](https://github.com/jesseduffield/lazygit) | 0.68.0          | Simple terminal UI for git commands                                    | MIT             | mise       |
+| core   | development     | [lazygit](https://github.com/jesseduffield/lazygit) | 0.69.0          | Simple terminal UI for git commands                                    | MIT             | mise       |
 | core   | development     | [nano](https://www.nano-editor.org/) | 9.2             | Text editor. An enhanced pico clone                                    | GPL-3.0         | dnf        |
 | core   | development     | [neovim](https://github.com/neovim/neovim) | 0.13.0          | Ambitious Vim-fork focused on extensibility and agility                | Apache-2.0      | mise       |
 | core   | development     | [vim-enhanced](https://github.com/vim/vim) | 9.2.1514        | Vi IMproved, a programmer's text editor with enhanced features         | VIM             | dnf        |
