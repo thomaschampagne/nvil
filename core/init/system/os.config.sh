@@ -16,6 +16,13 @@ useradd -m -d /home/${NVIL_USER} -s /bin/zsh -G wheel ${NVIL_USER}
 cp /etc/skel/.bashrc /home/${NVIL_USER}/
 chown ${NVIL_USER}:${NVIL_USER} /home/${NVIL_USER}/.bashrc
 
+# Pre-create ~/.ssh owned by the user so a fresh home volume seeds it
+# instead of the runtime creating it as root for the authorized_keys
+# bind mount (see entrypoint.sh, which repairs already-broken volumes).
+mkdir -p /home/${NVIL_USER}/.ssh
+chmod 700 /home/${NVIL_USER}/.ssh
+chown ${NVIL_USER}:${NVIL_USER} /home/${NVIL_USER}/.ssh
+
 # Add workspace dir
 mkdir -p ${NVIL_WORKSPACE_DIR}
 chown -R ${NVIL_USER}:${NVIL_USER} ${NVIL_WORKSPACE_DIR}
