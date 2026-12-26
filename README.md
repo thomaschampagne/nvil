@@ -207,7 +207,7 @@ nvil --list
 | check  | language        | [uv](https://github.com/astral-sh/uv) | 0.14.0          | Extremely fast Python package and project manager                      | MIT OR Apache-2.0 | mise       |
 | check  | language-server | [rust-analyzer](https://github.com/rust-lang/rust-analyzer) | 2026-12-21      | Rust language server                                                   | MIT OR Apache-2.0 | mise       |
 | core   | development     | [gcc](https://gcc.gnu.org/)    | 16.2.1          | GNU compiler collection                                                | GPL-3.0         | dnf        |
-| core   | development     | [git](https://github.com/git/git) | 2.56.1          | Distributed version control system                                     | GPL-2.0         | dnf        |
+| core   | development     | [git](https://github.com/git/git) | 2.98.0          | Distributed version control system                                     | GPL-2.0         | dnf        |
 | core   | development     | [helix](https://github.com/helix-editor/helix) | 25.07.1         | Post-modern modal text editor                                          | MPL-2.0         | mise       |
 | core   | development     | [lazygit](https://github.com/jesseduffield/lazygit) | 0.68.0          | Simple terminal UI for git commands                                    | MIT             | mise       |
 | core   | development     | [nano](https://www.nano-editor.org/) | 9.2             | Text editor. An enhanced pico clone                                    | GPL-3.0         | dnf        |
@@ -226,17 +226,17 @@ nvil --list
 | core   | language-server | [yaml-language-server](https://github.com/redhat-developer/yaml-language-server) | 2.0.0           | YAML language server with validation and completion                    | MIT             | npm        |
 | core   | monitoring      | [btop](https://github.com/aristocratos/btop) | 1.4.7           | Resource monitor that shows CPU, memory, disks, network, and processes | Apache-2.0      | dnf        |
 | core   | monitoring      | [fastfetch](https://github.com/fastfetch-cli/fastfetch) | 2.68.1          | Display information about your operating system, software, and hardware | MIT             | dnf        |
-| core   | monitoring      | [strace](https://github.com/strace/strace) | 7.3             | Trace system calls and signals                                         | LGPL-2.1        | dnf        |
+| core   | monitoring      | [strace](https://github.com/strace/strace) | 7.4             | Trace system calls and signals                                         | LGPL-2.1        | dnf        |
 | core   | network         | [netcat](https://sourceforge.net/projects/netcat/) | 1.238           | Utility for managing network connections                               | GPL-2.0         | dnf        |
 | core   | network         | [tcpdump](https://github.com/the-tcpdump-group/tcpdump) | 4.99.7          | Dump traffic on a network                                              | BSD-3-Clause    | dnf        |
 | core   | network         | [traceroute](https://sourceforge.net/projects/traceroute/) | 2.1.6           | Trace the route IP packets take to a host                              | GPL-2.0         | dnf        |
 | core   | network         | [wget2-wget](https://gitlab.com/gnuwget/wget2) | 2.3.0           | Non-interactive network downloader (wget2 variant)                     | GPL-3.0         | dnf        |
 | core   | package-manager | [npm](https://github.com/npm/cli) | 12.2.3          | JavaScript and Node.js package manager                                 | Artistic-2.0    | npm        |
-| core   | package-manager | [pnpm](https://github.com/pnpm/pnpm) | 12.30.1         | Fast, disk space efficient package manager                             | MIT             | pnpm       |
+| core   | package-manager | [pnpm](https://github.com/pnpm/pnpm) | 12.31.0         | Fast, disk space efficient package manager                             | MIT             | pnpm       |
 | core   | runtimes        | [node](https://github.com/nodejs/node) | 26.15.1         | Open-source, cross-platform JavaScript runtime environment             | MIT             | mise       |
 | core   | security        | [nmap](https://github.com/nmap/nmap) | 7.92            | Network exploration tool and security/port scanner                     | Nmap            | dnf        |
 | core   | security        | [openssl](https://github.com/openssl/openssl) | 4.0.4           | OpenSSL cryptographic toolkit                                          | Apache-2.0      | dnf        |
-| core   | shell           | [zellij](https://github.com/zellij-org/zellij) | 0.46.1          | Pluggable terminal workspace, with terminal multiplexer as the base feature | MIT             | mise       |
+| core   | shell           | [zellij](https://github.com/zellij-org/zellij) | 0.46.2          | Pluggable terminal workspace, with terminal multiplexer as the base feature | MIT             | mise       |
 | core   | shell           | [zsh](https://www.zsh.org/)    | 5.9.2           | Z SHell, a Bash-compatible command-line interpreter                    | MIT             | dnf        |
 | core   | system          | [dos2unix](https://waterlan.home.xs4all.nl/dos2unix.html) | 7.5.7           | Convert text between DOS, UNIX, and Mac formats                        | BSD-2-Clause    | dnf        |
 | core   | system          | [gzip](https://www.gnu.org/software/gzip/) | 1.14            | GNU compression utility                                                | GPL-3.0         | dnf        |
@@ -248,7 +248,7 @@ nvil --list
 | core   | system          | [xclip](https://github.com/astrand/xclip) | 0.13            | Command line interface to X selections (clipboard)                     | GPL-2.0         | dnf        |
 | core   | system          | [xsel](https://github.com/kfish/xsel) | 1.2.1           | Access X clipboard from the command line                               | GPL-2.0         | dnf        |
 | core   | system          | [yq](https://github.com/mikefarah/yq) | 4.53.3          | Lightweight and portable command-line YAML processor                   | MIT             | dnf        |
-| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.9          | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
+| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.14         | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
 | pick   | ai              | [opencode](https://github.com/anomalyco/opencode) | 2.6.7           | AI coding assistant for the terminal                                   | MIT             | mise       |
 | pick   | ai              | [rtk](https://github.com/rtk-ai/rtk) | 1.4.0           | Terminal AI coding assistant                                           | MIT             | mise       |
 | pick   | backups         | [restic](https://github.com/restic/restic) | 0.20.0          | Fast, secure, efficient backup program                                 | BSD-2-Clause    | mise       |
@@ -258,6 +258,7 @@ nvil --list
 | pick   | development     | [hyperfine](https://github.com/sharkdp/hyperfine) | 2.0.0           | A command-line benchmarking tool                                       | Apache-2.0      | mise       |
 | pick   | development     | [just](https://github.com/casey/just) | 1.60.0          | Just a command runner                                                  | CC0-1.0         | mise       |
 | pick   | development     | [miniserve](https://github.com/svenstaro/miniserve) | 0.35.0          | For when you really just want to serve some files over HTTP right now  | MIT             | mise       |
+| pick   | development     | [mitos](https://github.com/mitos-editor/mitos) | 0.3.0           | Fast and minimal modal text editor (Helix fork)                        | MPL-2.0         | mise       |
 | pick   | development     | [serpl](https://github.com/yassinebridi/serpl) | 0.3.11          | A simple terminal UI for search and replace, ala VS Code               | MIT             | mise       |
 | pick   | development     | [tokei](https://github.com/XAMPPRocky/tokei) | 15.0.0          | A program that displays statistics about your code                     | Apache-2.0      | brew       |
 | pick   | development     | [tuicr](https://github.com/agavra/tuicr) | 0.31.0          | Terminal UI for code review with vim keybindings and GitHub PR integration | MIT             | mise       |
@@ -275,7 +276,7 @@ nvil --list
 | pick   | formatter       | [prettier](https://github.com/prettier/prettier) | 3.10.3          | Opinionated code formatter for JavaScript, CSS, JSON, GraphQL, Markdown, YAML | MIT             | npm        |
 | pick   | language        | [go](https://github.com/golang/go) | 1.27.5          | Open source programming language to build simple/reliable/efficient software | BSD-3-Clause    | mise       |
 | pick   | language        | [python](https://github.com/python/cpython) | 3.15.3          | High-level, general-purpose programming language                       | PSF-2.0         | mise       |
-| pick   | language        | [rust](https://github.com/rust-lang/rust) | 1.100.1         | Systems programming language focused on safety, speed and concurrency  | MIT OR Apache-2.0 | mise       |
+| pick   | language        | [rust](https://github.com/rust-lang/rust) | 1.101.0         | Systems programming language focused on safety, speed and concurrency  | MIT OR Apache-2.0 | mise       |
 | pick   | language        | [tslib](https://github.com/tslint-org/tslib) | 2.9.1           | TypeScript helper library for effective TypeScript                     | Apache-2.0      | npm        |
 | pick   | language        | [typescript](https://github.com/microsoft/TypeScript) | 6.0.3           | Typed superset of JavaScript that compiles to plain JavaScript         | Apache-2.0      | npm        |
 | pick   | language-server | [dockerfile-language-server-nodejs](https://github.com/rcjsuen/dockerfile-language-server-nodejs) | 0.15.0          | Dockerfile language server for syntax highlighting and validation      | MIT             | npm        |
@@ -298,7 +299,7 @@ nvil --list
 | pick   | security        | [sops](https://github.com/getsops/sops) | 3.13.3          | Simple and flexible tool for managing secrets                          | MPL-2.0         | mise       |
 | pick   | security        | [syft](https://github.com/anchore/syft) | 1.58.0          | Generate Software Bill of Materials (SBOM) from container images and filesystems | Apache-2.0      | mise       |
 | pick   | security        | [trivy](https://github.com/aquasecurity/trivy) | 0.77.0          | Find and fix container misconfigurations, IaC issues, and vulnerabilities | Apache-2.0      | mise       |
-| pick   | security        | [trufflehog](https://github.com/trufflesecurity/trufflehog) | 3.100.2         | Find and verify credentials in your codebase                           | AGPL-3.0        | mise       |
+| pick   | security        | [trufflehog](https://github.com/trufflesecurity/trufflehog) | 3.101.0         | Find and verify credentials in your codebase                           | AGPL-3.0        | mise       |
 | pick   | shell           | [agg](https://github.com/asciinema/agg) | 1.9.0           | Asciicast to GIF converter                                             | GPL-3.0         | mise       |
 | pick   | shell           | [asciinema](https://github.com/asciinema/asciinema) | 3.2.1           | Terminal session recorder, streamer and player                         | GPL-3.0         | mise       |
 | pick   | shell           | [chezmoi](https://github.com/twpayne/chezmoi) | 2.75.0          | Manage your dotfiles across multiple diverse machines, securely        | MIT             | mise       |
@@ -311,7 +312,7 @@ nvil --list
 | pick   | system          | [hexyl](https://github.com/sharkdp/hexyl) | 0.17.0          | A command-line hex viewer                                              | Apache-2.0      | mise       |
 | productivity | productivity    | [pomo](https://github.com/Bahaaio/pomo) | 1.2.1           | Terminal Pomodoro timer with TUI, ASCII art, notifications, statistics | MIT             | mise       |
 
-Total: 116 packages
+Total: 117 packages
 <!-- nvil-tools:end -->
 
 ## Project Structure
