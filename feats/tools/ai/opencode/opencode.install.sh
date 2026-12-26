@@ -21,3 +21,7 @@ cd "$(dirname "$0")"
 # Copy .opencode.jsonc to home config
 mkdir -p ~/.config/opencode/
 cp ./opencode.jsonc ~/.config/opencode/
+
+# Install the curated OpenCode v2 agents globally (see README.md)
+mkdir -p ~/.config/opencode/agents
+cp -R ./agents/. ~/.config/opencode/agents/
