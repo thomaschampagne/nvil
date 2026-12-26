@@ -53,6 +53,20 @@ opencode feature — container-only by design:
 | `ux-ui/ux-microcopy-reviewer` | UX & UI | `categories/08-business-product/ux-microcopy-reviewer.md` |
 | `ux-ui/ui-ux-tester` | UX & UI | `categories/04-quality-security/ui-ux-tester.md` |
 
+## Skills
+
+This directory (`skills/`) is the single source of truth for globally installed
+OpenCode skills, shipped with the opencode feature — container-only by design:
+
+- `opencode.install.sh` copies `skills/` to `~/.config/opencode/skills/` at
+  image build time — OpenCode's global skills location — so every project
+  inside the NVIL container sees them.
+
+| Skill | What it does |
+|-------|--------------|
+| `caveman` | Ultra-compressed response mode (lite/full/ultra) — cuts token usage while keeping technical accuracy |
+| `conventional-commit` | Creates git commits following the Conventional Commits spec with this project's types, scopes, and rules |
+
 ## Source
 
 Upstream: https://github.com/VoltAgent/awesome-claude-code-subagents (MIT).

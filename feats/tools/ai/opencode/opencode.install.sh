@@ -25,3 +25,7 @@ cp ./opencode.jsonc ~/.config/opencode/
 # Install the curated OpenCode v2 agents globally (see README.md)
 mkdir -p ~/.config/opencode/agents
 cp -R ./agents/. ~/.config/opencode/agents/
+
+# Install skills globally (caveman token-saving skill, see README.md)
+mkdir -p ~/.config/opencode/skills
+cp -R ./skills/. ~/.config/opencode/skills/
