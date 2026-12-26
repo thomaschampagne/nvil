@@ -3,7 +3,9 @@ set shell := ["sh", "-e", "-o", "pipefail", "-c"]
 
 # All paths are anchored to this justfile's directory (.nvil/), so recipes
 # work both as `cd .nvil && just ...` and as `just -f .nvil/justfile ...`
-# from the workspace root.
+# from the workspace root. Interpolated paths are always quoted: on Windows
+# justfile_directory() returns backslash paths (C:\Users\...), and an
+# unquoted backslash is an escape character for sh, mangling the path.
 config_dir := justfile_directory()
 compose_file := config_dir + "/.nvil.yaml"
 service := "nvil"
@@ -17,19 +19,19 @@ alias hr := hard-reset
 # List all available commands
 [default]
 list:
-  @just --justfile {{justfile()}} --list
+  @just --justfile "{{justfile()}}" --list
 
 # Copy .env.sample to .env if missing (run once)
 init-env:
-  @if [ ! -f {{config_dir}}/.env ]; then \
+  @if [ ! -f "{{config_dir}}/.env" ]; then \
     echo "Making copy of {{config_dir}}/.env.sample to {{config_dir}}/.env. You may edit it according to your needs."; \
-    cp {{config_dir}}/.env.sample {{config_dir}}/.env; \
+    cp "{{config_dir}}/.env.sample" "{{config_dir}}/.env"; \
   fi
 
 # Start and connect to nvil container via zellij
 connect: init-env start-runtime
-  podman compose -f {{compose_file}} up -d
-  podman compose -f {{compose_file}} exec {{service}} zsh -ic zellij
+  podman compose -f "{{compose_file}}" up -d
+  podman compose -f "{{compose_file}}" exec {{service}} zsh -ic zellij
 
 start-runtime:
 	@if [ "{{os()}}" = "linux" ]; then \
@@ -43,7 +45,7 @@ start-runtime:
 
 # Stop container (preserves volumes/state)
 stop: start-runtime
-  podman compose -f {{compose_file}} stop {{service}}
+  podman compose -f "{{compose_file}}" stop {{service}}
 
 # Reset
 hard-reset: delete connect
@@ -51,4 +53,4 @@ hard-reset: delete connect
 # Delete container stack AND volumes
 [confirm("Delete nvil container stack and volumes? (y/n)")]
 delete: start-runtime
-  podman compose -f {{compose_file}} down -v
+  podman compose -f "{{compose_file}}" down -v
