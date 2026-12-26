@@ -24,8 +24,24 @@ if [ "${NVIL_SSH_ENABLED:-true}" = "true" ] && command -v dropbear > /dev/null; 
         dropbearkey -t ed25519 -f "$ssh_host_key" > /dev/null \
             || echo "dropbear: cannot generate host key at $ssh_host_key" >&2
     fi
+    # The mounted authorized_keys may be root-owned and group/other-
+    # writable (e.g. bind-mounted from Windows/WSL, mode 777), which
+    # dropbear rejects. Materialize a private, user-owned copy and
+    # point dropbear at it with -D. Strip CR so CRLF host files work.
+    dropbear_args=()
+    if [ -s "$ssh_dir/authorized_keys" ]; then
+        dropbear_auth_dir="$ssh_dir/dropbear"
+        if mkdir -p "$dropbear_auth_dir" 2> /dev/null \
+            && tr -d '\r' < "$ssh_dir/authorized_keys" > "$dropbear_auth_dir/authorized_keys" 2> /dev/null; then
+            chmod 700 "$dropbear_auth_dir" 2> /dev/null || true
+            chmod 600 "$dropbear_auth_dir/authorized_keys" 2> /dev/null || true
+            dropbear_args=(-D "$dropbear_auth_dir")
+        else
+            echo "dropbear: cannot materialize authorized_keys; using mounted file" >&2
+        fi
+    fi
     if [ -r "$ssh_host_key" ]; then
-        dropbear -E -s -w -p "${NVIL_SSH_PORT:-2222}" -r "$ssh_host_key" \
+        dropbear -E -s -w "${dropbear_args[@]}" -p "${NVIL_SSH_PORT:-2222}" -r "$ssh_host_key" \
             || echo "dropbear: failed to start on port ${NVIL_SSH_PORT:-2222}" >&2
     fi
 fi

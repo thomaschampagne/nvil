@@ -173,6 +173,14 @@ If a variable is left unset, the compose file falls back to `nvil` for
 | `NVIL_SSH_PUBLIC_KEY`   | `~/.ssh/id_ed25519.pub`                    | Public key mounted as `~/.ssh/authorized_keys`     |
 | `TZ`                    | `Europe/Paris`                             | Timezone                                           |
 
+> **SSH:** the server only needs your *public* key (`NVIL_SSH_PUBLIC_KEY`,
+> mounted as `~/.ssh/authorized_keys`). To connect, use your *private* key
+> (no `.pub` suffix):
+>
+> ```bash
+> ssh smith@localhost -p 2222 -i ~/.ssh/id_ed25519
+> ```
+
 ### Lifecycle Commands
 
 Run these from inside `.nvil/` (or prefix with `-f .nvil/justfile` from
