@@ -61,6 +61,7 @@ go clean -cache -modcache -testcache   # for Go tools
 | `core/`    | Base Rhel Based image with shell, editors, core tools  |
 | `feats/`   | Modular tool features (languages, runtimes, CLI tools) |
 | `flavors/` | Dockerfile compositions (core + selected feats)        |
+| `.nvil/`   | User-facing config templates (compose, justfile, env sample) |
 | `.dev/`    | Local dev compose files                                |
 
 ## Gotchas

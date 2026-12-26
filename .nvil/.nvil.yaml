@@ -11,7 +11,8 @@ services:
       - /mnt/wslg/runtime-dir/wayland-0:/run/user/smith/wayland-0:ro # Required to get full copy/paste support through wayland (helix needs it)
       - ${NVIL_SSH_PUBLIC_KEY:-${HOME}/.ssh/id_ed25519.pub}:/home/smith/.ssh/authorized_keys:ro # SSH login public key for dropbear
       - nvil-home-data:/home/smith
-      - .:/home/smith/workspace
+      # Parent directory of .nvil/ — your workspace, mounted at /home/smith/workspace
+      - ..:/home/smith/workspace
     network_mode: host
     cap_add:
       - NET_RAW

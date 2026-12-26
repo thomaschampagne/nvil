@@ -19,8 +19,7 @@
   - [NVIL vs Dev Containers](#nvil-vs-dev-containers)
   - [Architecture](#architecture)
   - [Usage](#usage)
-    - [Environment Variables](#environment-variables)
-    - [Setup](#setup)
+    - [Configuration](#configuration)
     - [Lifecycle Commands](#lifecycle-commands)
   - [Build Your Own Flavor](#build-your-own-flavor)
   - [Available Tools in Full Flavor](#available-tools-in-full-flavor)
@@ -63,19 +62,29 @@ A rootful machine exposes `/run/podman/podman.sock`, which is what the Windows h
 ```bash
 cd /path/to/your-projects-workspace
 
-# Download sample files
-curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/.nvil.yaml -o .nvil.yaml
-curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/justfile -o justfile
-curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/.env.sample -o .env
+# All NVIL configuration lives in one folder: .nvil/
+# (its parent directory is your workspace — see below)
+mkdir -p .nvil
+curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/.nvil/.nvil.yaml -o .nvil/.nvil.yaml
+curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/.nvil/justfile -o .nvil/justfile
+curl -fsSL https://raw.githubusercontent.com/thomaschampagne/nvil/main/.nvil/.env.sample -o .nvil/.env.sample
 
-# Edit .env with your info and preferences
-vi .env
+# Make your personal config from the sample, then edit it
+# (git identity, editor, timezone…)
+cp .nvil/.env.sample .nvil/.env
+vi .nvil/.env
 
 # Launch
-just connect
+cd .nvil && just connect
 ```
 
 You're in a fully configured dev environment. See [Usage](#usage) for details.
+
+> **Where things live:** keep every NVIL file inside `.nvil/` — the compose
+> file, the `justfile`, and your personal `.env` (never committed). Your
+> projects stay in `.nvil/`'s parent directory, which is mounted into the
+> container as `/home/smith/workspace`. From the workspace root, the
+> equivalent launch is `just -f .nvil/justfile connect`.
 
 ## Features
 
@@ -101,8 +110,8 @@ You're in a fully configured dev environment. See [Usage](#usage) for details.
 ┌─────────────────────────────────────────────────┐
 │                   Your Host                     │
 │  ┌─────────────┐     ┌──────────────────────┐   │
-│  │  Projects   │     │   .nvil.yaml +       │   │
-│  │  Directory  │ --> │   .nvil.env          │   │
+│  │  Projects   │     │   .nvil/             │   │
+│  │  Directory  │ --> │   (.nvil.yaml, .env) │   │
 │  └─────────────┘     └──────────────────────┘   │
 │         ▲                      │                │
 │         |                      ▼                │
@@ -129,31 +138,49 @@ You're in a fully configured dev environment. See [Usage](#usage) for details.
 
 ## Usage
 
-### Environment Variables
+### Configuration
 
-Copy and edit the sample:
+Everything you configure lives in `.nvil/`: the compose file `.nvil.yaml`,
+the `justfile`, and your personal `.env`. Your projects go in `.nvil/`'s
+parent directory — that parent is mounted into the container as
+`/home/smith/workspace`, so there is no workspace path to configure.
+
+Create your `.env` from the sample (inside `.nvil/`, or from the workspace
+root with the `.nvil/` prefix), then edit it:
 
 ```bash
-cp .env.sample .env
+cp .nvil/.env.sample .nvil/.env   # from the workspace root
+# or: cd .nvil && cp .env.sample .env
 ```
 
-| Variable                   | Default                                    | Description                                         |
-| -------------------------- | ------------------------------------------ | --------------------------------------------------- |
-| `NVIL_CONTAINER_NAME`      | `nvil`                                     | Container name and hostname                         |
-| `NVIL_IMAGE`               | `ghcr.io/thomaschampagne/nvil-full:latest` | Image to use                                        |
-| `NVIL_WORKSPACE_HOST_PATH` | `.`                                        | Host path mounted as `/home/${NVIL_USER}/workspace` |
-| `NVIL_GIT_USER_NAME`       | `Smith Black`                              | Git user name                                       |
-| `NVIL_GIT_USER_EMAIL`      | `smith.black@dev.local`                    | Git user email                                      |
-| `NVIL_DEFAULT_EDITOR`      | `hx`                                       | Default editor (`hx`, `nvim`, etc.)                 |
-| `TZ`                       | `Europe/Paris`                             | Timezone                                            |
+Running `just connect` also creates `.nvil/.env` from the sample
+automatically if it is missing, but edit it first so your git identity,
+editor, and timezone are set on the first launch.
 
-### Setup
+Defaults below are the values in `.env.sample` (what you get after `cp`).
+If a variable is left unset, the compose file falls back to `nvil` for
+`NVIL_CONTAINER_NAME` and `default-nvil-home-data` for `NVIL_HOME_DATA_NAME`.
 
-Create `.nvil.yaml` in your workspace directory (e.g., `/home/user/Projects/.nvil.yaml`):
+| Variable                | Default                                    | Description                                        |
+| ----------------------- | ------------------------------------------ | -------------------------------------------------- |
+| `NVIL_CONTAINER_NAME`   | `nvil-sample-full`                         | Container name and hostname                        |
+| `NVIL_IMAGE`            | `ghcr.io/thomaschampagne/nvil-full:latest` | Image to use                                       |
+| `NVIL_HOME_DATA_NAME`   | `nvil-sample-home-data`                    | Name of the volume holding your home directory     |
+| `NVIL_GIT_USER_NAME`    | `Smith Black`                              | Git user name                                      |
+| `NVIL_GIT_USER_EMAIL`   | `smith.black@dev.local`                    | Git user email                                     |
+| `NVIL_DEFAULT_EDITOR`   | `hx`                                       | Default editor (`hx`, `nvim`, etc.)                |
+| `NVIL_SSH_ENABLED`      | `true`                                     | Start the SSH server (dropbear) at container start |
+| `NVIL_SSH_PUBLIC_KEY`   | `~/.ssh/id_ed25519.pub`                    | Public key mounted as `~/.ssh/authorized_keys`     |
+| `TZ`                    | `Europe/Paris`                             | Timezone                                           |
 
 ### Lifecycle Commands
 
+Run these from inside `.nvil/` (or prefix with `-f .nvil/justfile` from
+the workspace root — see [Quick Start](#quick-start)):
+
 ```bash
+cd .nvil
+
 # Start and connect (uses WSL-native podman; podman machine auto-start only on Windows podman.exe)
 just connect
 
@@ -326,10 +353,12 @@ Total: 117 packages
 │   └── frameworks/         # Framework-specific tooling
 ├── flavors/                # Dockerfiles that compose core + feats
 ├── .github/workflows/      # CI for building and publishing images
-├── justfile                # Task runner for lifecycle commands
+├── .nvil/                  # User-facing config (copy to your workspace)
+│   ├── justfile            # Task runner for lifecycle commands
+│   ├── .nvil.yaml          # Compose file (mounts .nvil/'s parent as workspace)
+│   ├── .env.sample         # Environment template
+│   └── .env                # Your personal config (local only, gitignored)
 ├── nvil.img.make.sh        # Image build script
-├── .env.sample             # Environment template
-├── .nvil.yaml              # Compose template (create in your workspace)
 └── .dev/                   # Local dev compose files
 ```
 

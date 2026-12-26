@@ -50,6 +50,7 @@ NVIL (from French "enclume" meaning "anvil") is a portable, terminal-first devel
 | `core/cmd/` | CLI tools: `nvil`, `entrypoint.sh`, `list.pkgs.sh` |
 | `feats/` | Modular features (opt-in for flavors) |
 | `flavors/` | Image variants that extend core |
+| `.nvil/` | User-facing config templates: compose file, justfile, `.env.sample` |
 | `.dev/` | Local development compose files and build scripts |
 
 ## Development setup
@@ -93,11 +94,15 @@ podman compose -f .dev/full-dev.nvil.yaml up -d
 
 ### Environment variables
 
+User-facing configuration lives in `.nvil/` (see `README.md` → Usage).
+Your personal config is the gitignored `.nvil/.env`:
+
 ```bash
-cp .env.sample .env
-# Edit .env to customize:
-#   NVIL_USER - username inside container (default: smith)
-#   NVIL_WORKSPACE_DIR - mounted workspace path (default: ./workspace)
+cp .nvil/.env.sample .nvil/.env
+# Edit .nvil/.env to customize:
+#   NVIL_CONTAINER_NAME, NVIL_IMAGE, NVIL_HOME_DATA_NAME,
+#   NVIL_GIT_USER_NAME/EMAIL, NVIL_DEFAULT_EDITOR,
+#   NVIL_SSH_ENABLED, NVIL_SSH_PUBLIC_KEY, TZ
 ```
 
 ### Build arguments

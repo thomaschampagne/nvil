@@ -1,7 +1,11 @@
 set dotenv-load
 set shell := ["sh", "-e", "-o", "pipefail", "-c"]
 
-compose_file := ".nvil.yaml"
+# All paths are anchored to this justfile's directory (.nvil/), so recipes
+# work both as `cd .nvil && just ...` and as `just -f .nvil/justfile ...`
+# from the workspace root.
+config_dir := justfile_directory()
+compose_file := config_dir + "/.nvil.yaml"
 service := "nvil"
 
 # Quick aliases
@@ -13,13 +17,13 @@ alias hr := hard-reset
 # List all available commands
 [default]
 list:
-  @just --list
+  @just --justfile {{justfile()}} --list
 
 # Copy .env.sample to .env if missing (run once)
 init-env:
-  @if [ ! -f .env ]; then \
-    echo "Making copy of .env.sample to .env. You may edit it according to your needs."; \
-    cp .env.sample .env; \
+  @if [ ! -f {{config_dir}}/.env ]; then \
+    echo "Making copy of {{config_dir}}/.env.sample to {{config_dir}}/.env. You may edit it according to your needs."; \
+    cp {{config_dir}}/.env.sample {{config_dir}}/.env; \
   fi
 
 # Start and connect to nvil container via zellij
