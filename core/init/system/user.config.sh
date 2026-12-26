@@ -13,8 +13,8 @@ if [ "$(whoami)" != "${NVIL_USER}" ]; then
 fi
 
 # Configure Git
-git config --global --add safe.directory ${NVIL_WORKSPACE_DIR}
-git config --global --add safe.directory /home/${NVIL_USER}
+git config --global --add safe.directory "${NVIL_WORKSPACE_DIR}/*"
+git config --global --add safe.directory "/home/${NVIL_USER}/*"
 git config --global init.defaultBranch main
 git config --global core.autocrlf true                                                                                                           # Ensure skip LF vs CRLF comparison
 git config --global alias.prune-deprecated-branches "!git fetch -p && git branch -vv | grep ': gone]' | awk '{print \$1}' | xargs git branch -D" # Prune local branches have been tracked remotely and are no longer tracked
