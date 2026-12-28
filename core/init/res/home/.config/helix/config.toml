@@ -48,6 +48,9 @@ select = "underline" # Underline cursor when in selection mode
 space = "all" # White-spaces dots
 # newline = "all"
 
+[editor.file-picker]
+hidden = false # Show dot files/folders in file picker
+
 [keys.normal]
 # Opens lazygit in a new temporary buffer and redraws Helix after closing
 "C-g" = [
@@ -73,6 +76,7 @@ space = "all" # White-spaces dots
 
 # Comment current line and move down
 "C-c" = ["toggle_comments", "move_line_down"]
+
 # Move line down/up
 "A-j" = ["extend_to_line_bounds", "delete_selection", "move_line_down", "paste_after"]
 "A-k" = ["extend_to_line_bounds", "delete_selection", "move_line_up", "paste_before"]
@@ -81,9 +85,14 @@ space = "all" # White-spaces dots
 C-right = "move_next_word_start"
 C-left = "move_prev_word_end"
 
+# Copy buffer name to clipboard (cross-platform: Wayland, Windows, X11, macOS)
+# Picks the first available clipboard tool: wl-copy, clip, xclip, xsel, pbcopy
+"A-L" = ":sh echo -n '%{buffer_name}' | tr '\\134' '/' | { if [ -n \"$WAYLAND_DISPLAY\" ] && command -v wl-copy >/dev/null 2>&1; then wl-copy; elif command -v clip >/dev/null 2>&1 || command -v clip.exe >/dev/null 2>&1; then clip; elif [ -n \"$DISPLAY\" ] && command -v xclip >/dev/null 2>&1; then xclip -selection clipboard -in; elif [ -n \"$DISPLAY\" ] && command -v xsel >/dev/null 2>&1; then xsel --clipboard --input; elif command -v pbcopy >/dev/null 2>&1; then pbcopy; fi; }"
+
 [keys.insert]
 # Simple 'jj' sequence to quickly escape back to normal mode
 j = { j = "normal_mode" }
+
 # L/R word navigation
 C-right = "move_next_word_start"
 C-left = "move_prev_word_end"
