@@ -325,7 +325,7 @@ nvil --list
 | pick   | productivity    | [xan](https://github.com/medialab/xan) | 0.61.0          | Terminal multiplexer with batteries included                           | Unlicense       | mise       |
 | pick   | runtimes        | [bun](https://github.com/oven-sh/bun) | 1.5.0           | Fast all-in-one JavaScript runtime and toolkit                         | MIT             | mise       |
 | pick   | search          | [fd](https://github.com/sharkdp/fd) | 10.5.2          | A simple, fast and user-friendly alternative to find                   | Apache-2.0      | mise       |
-| pick   | search          | [fzf](https://github.com/junegunn/fzf) | 0.76.0          | A command-line fuzzy finder                                            | MIT             | mise       |
+| pick   | search          | [fzf](https://github.com/junegunn/fzf) | 0.77.0          | A command-line fuzzy finder                                            | MIT             | mise       |
 | pick   | search          | [navi](https://github.com/denisidoro/navi) | 2.24.0          | An interactive cheatsheet tool for the command-line                    | Apache-2.0      | mise       |
 | pick   | search          | [ripgrep](https://github.com/BurntSushi/ripgrep) | 16.0.0          | Recursively searches directories for a regex pattern while respecting your gitignore | Unlicense       | mise       |
 | pick   | search          | [sd](https://github.com/chmln/sd) | 1.1.0           | Intuitive find and replace CLI (sed alternative)                       | MIT             | mise       |
@@ -341,7 +341,7 @@ nvil --list
 | pick   | shell           | [glow](https://github.com/charmbracelet/glow) | 3.1.0           | Render markdown on the CLI, with pizzazz                               | MIT             | mise       |
 | pick   | shell           | [grex](https://github.com/pemistahl/grex) | 1.4.6           | A command-line tool for generating regular expressions from test cases | Apache-2.0      | mise       |
 | pick   | shell           | [lnav](https://github.com/tstack/lnav) | 0.14.1          | Log file navigator with format detection and color-coded output        | BSD-2-Clause    | mise       |
-| pick   | shell           | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 33.4.4          | The most customisable and low-latency cross platform/shell prompt renderer | MIT             | mise       |
+| pick   | shell           | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 33.6.1          | The most customisable and low-latency cross platform/shell prompt renderer | MIT             | mise       |
 | pick   | shell           | [watchexec](https://github.com/watchexec/watchexec) | 2.9.1           | Execute commands when files change                                     | Apache-2.0      | mise       |
 | pick   | shell           | [zoxide](https://github.com/ajeetdsouza/zoxide) | 0.11.0          | A smarter cd command. Supports all major shells                        | MIT             | mise       |
 | pick   | system          | [hexyl](https://github.com/sharkdp/hexyl) | 0.17.0          | A command-line hex viewer                                              | Apache-2.0      | mise       |
