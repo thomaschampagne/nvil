@@ -240,11 +240,12 @@ nvil --list
 | -      | -               | llvm                           | 23.1.8          | -                                                                      | -               | dnf        |
 | check  | formatter       | [ruff](https://github.com/astral-sh/ruff) | 0.17.8          | Extremely fast Python linter and formatter                             | MIT             | mise       |
 | check  | language        | [uv](https://github.com/astral-sh/uv) | 0.14.0          | Extremely fast Python package and project manager                      | MIT OR Apache-2.0 | mise       |
-| check  | language-server | [rust-analyzer](https://github.com/rust-lang/rust-analyzer) | 2026-12-21      | Rust language server                                                   | MIT OR Apache-2.0 | mise       |
+| check  | language-server | [rust-analyzer](https://github.com/rust-lang/rust-analyzer) | 2026-12-28      | Rust language server                                                   | MIT OR Apache-2.0 | mise       |
 | core   | development     | [gcc](https://gcc.gnu.org/)    | 16.2.1          | GNU compiler collection                                                | GPL-3.0         | dnf        |
 | core   | development     | [git](https://github.com/git/git) | 2.98.0          | Distributed version control system                                     | GPL-2.0         | dnf        |
 | core   | development     | [helix](https://github.com/helix-editor/helix) | 25.07.1         | Post-modern modal text editor                                          | MPL-2.0         | mise       |
 | core   | development     | [lazygit](https://github.com/jesseduffield/lazygit) | 0.69.0          | Simple terminal UI for git commands                                    | MIT             | mise       |
+| core   | development     | [mitos](https://github.com/mitos-editor/mitos) | 0.4.0           | Fast and minimal modal text editor (Helix fork)                        | MPL-2.0         | mise       |
 | core   | development     | [nano](https://www.nano-editor.org/) | 9.2             | Text editor. An enhanced pico clone                                    | GPL-3.0         | dnf        |
 | core   | development     | [neovim](https://github.com/neovim/neovim) | 0.13.0          | Ambitious Vim-fork focused on extensibility and agility                | Apache-2.0      | mise       |
 | core   | development     | [vim-enhanced](https://github.com/vim/vim) | 9.2.1514        | Vi IMproved, a programmer's text editor with enhanced features         | VIM             | dnf        |
@@ -283,7 +284,7 @@ nvil --list
 | core   | system          | [xclip](https://github.com/astrand/xclip) | 0.13            | Command line interface to X selections (clipboard)                     | GPL-2.0         | dnf        |
 | core   | system          | [xsel](https://github.com/kfish/xsel) | 1.2.1           | Access X clipboard from the command line                               | GPL-2.0         | dnf        |
 | core   | system          | [yq](https://github.com/mikefarah/yq) | 4.53.3          | Lightweight and portable command-line YAML processor                   | MIT             | dnf        |
-| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.14         | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
+| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.15         | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
 | pick   | ai              | [opencode](https://github.com/anomalyco/opencode) | 2.6.7           | AI coding assistant for the terminal                                   | MIT             | mise       |
 | pick   | ai              | [rtk](https://github.com/rtk-ai/rtk) | 1.4.0           | Terminal AI coding assistant                                           | MIT             | mise       |
 | pick   | backups         | [restic](https://github.com/restic/restic) | 0.20.0          | Fast, secure, efficient backup program                                 | BSD-2-Clause    | mise       |
@@ -293,7 +294,6 @@ nvil --list
 | pick   | development     | [hyperfine](https://github.com/sharkdp/hyperfine) | 2.0.0           | A command-line benchmarking tool                                       | Apache-2.0      | mise       |
 | pick   | development     | [just](https://github.com/casey/just) | 1.60.0          | Just a command runner                                                  | CC0-1.0         | mise       |
 | pick   | development     | [miniserve](https://github.com/svenstaro/miniserve) | 0.35.0          | For when you really just want to serve some files over HTTP right now  | MIT             | mise       |
-| core   | development     | [mitos](https://github.com/mitos-editor/mitos) | 0.3.0           | Fast and minimal modal text editor (Helix fork)                        | MPL-2.0         | mise       |
 | pick   | development     | [serpl](https://github.com/yassinebridi/serpl) | 0.3.11          | A simple terminal UI for search and replace, ala VS Code               | MIT             | mise       |
 | pick   | development     | [tokei](https://github.com/XAMPPRocky/tokei) | 15.0.0          | A program that displays statistics about your code                     | Apache-2.0      | brew       |
 | pick   | development     | [tuicr](https://github.com/agavra/tuicr) | 0.31.0          | Terminal UI for code review with vim keybindings and GitHub PR integration | MIT             | mise       |
@@ -342,7 +342,7 @@ nvil --list
 | pick   | shell           | [grex](https://github.com/pemistahl/grex) | 1.4.6           | A command-line tool for generating regular expressions from test cases | Apache-2.0      | mise       |
 | pick   | shell           | [lnav](https://github.com/tstack/lnav) | 0.14.1          | Log file navigator with format detection and color-coded output        | BSD-2-Clause    | mise       |
 | pick   | shell           | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 33.6.1          | The most customisable and low-latency cross platform/shell prompt renderer | MIT             | mise       |
-| pick   | shell           | [watchexec](https://github.com/watchexec/watchexec) | 2.9.1           | Execute commands when files change                                     | Apache-2.0      | mise       |
+| pick   | shell           | [watchexec](https://github.com/watchexec/watchexec) | 2.10.0          | Execute commands when files change                                     | Apache-2.0      | mise       |
 | pick   | shell           | [zoxide](https://github.com/ajeetdsouza/zoxide) | 0.11.0          | A smarter cd command. Supports all major shells                        | MIT             | mise       |
 | pick   | system          | [hexyl](https://github.com/sharkdp/hexyl) | 0.17.0          | A command-line hex viewer                                              | Apache-2.0      | mise       |
 | productivity | productivity    | [pomo](https://github.com/Bahaaio/pomo) | 1.2.1           | Terminal Pomodoro timer with TUI, ASCII art, notifications, statistics | MIT             | mise       |
