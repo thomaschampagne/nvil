@@ -21,7 +21,7 @@ zoxide add ${NVIL_WORKSPACE_DIR}
 zoxide add ~/.cache
 zoxide add ~/.config
 zoxide add ~/.config/dprint
-zoxide add ~/.config/helix
+zoxide add ~/.config/mitos
 zoxide add ~/.config/mise
 zoxide add ~/.config/yazi
 zoxide add ~/.config/zellij

@@ -16,8 +16,8 @@ mise use -g ruff@latest
 pip cache purge || true
 mise prune --yes && mise cache clean
 
-# Helix language config
-cat >> ~/.config/helix/languages.toml << 'EOF'
+# Mitos language config
+cat >> ~/.config/mitos/languages.toml << 'EOF'
 [[language]]
 name = "python"
 auto-format = true

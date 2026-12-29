@@ -12,8 +12,8 @@ npm cache verify
 # Install yaml formatter
 dprint add --global dockerfile
 
-# Add Helix language config
-cat >>~/.config/helix/languages.toml <<'EOF'
+# Add Mitos language config
+cat >>~/.config/mitos/languages.toml <<'EOF'
 [[language]]
 name = "dockerfile"
 formatter = { command = "dprint", args = ["fmt", "--stdin", "dockerfile"] }

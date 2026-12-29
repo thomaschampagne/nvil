@@ -20,8 +20,8 @@ npm add -g -y @angular/cli \
 # Force pnpm clean
 npm cache verify
 
-# Helix language config
-cat >>~/.config/helix/languages.toml <<'EOF'
+# Mitos language config
+cat >>~/.config/mitos/languages.toml <<'EOF'
 
 # --- ESLint ---
 [language-server.eslint]

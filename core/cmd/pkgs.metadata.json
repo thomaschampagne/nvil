@@ -491,6 +491,16 @@
   },
   {
     "scope": "core",
+    "name": "mitos",
+    "command": "ms",
+    "description": "Fast and minimal modal text editor (Helix fork)",
+    "repo_url": "https://github.com/mitos-editor/mitos",
+    "licence": "MPL-2.0",
+    "packageManager": "mise",
+    "category": "development"
+  },
+  {
+    "scope": "core",
     "name": "neovim",
     "command": "nvim",
     "description": "Ambitious Vim-fork focused on extensibility and agility",

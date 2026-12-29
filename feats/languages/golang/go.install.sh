@@ -16,8 +16,8 @@ go install mvdan.cc/gofumpt@latest
 # Clean cache to reduc image size
 go clean -cache -modcache -testcache
 
-# Helix language config
-cat >> ~/.config/helix/languages.toml << 'EOF'
+# Mitos language config
+cat >> ~/.config/mitos/languages.toml << 'EOF'
 [[language]]
 name = "go"
 auto-format = true

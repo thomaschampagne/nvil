@@ -1,5 +1,5 @@
 # ============================================================
-# ~/.config/helix/ignore
+# ~/.config/mitos/ignore
 # Scope: picker (space-f) + global search (space-/) visibility only.
 # Does NOT affect git, builds, or LSP. Project .gitignore is already
 # read automatically inside git repos (git-ignore/git-global/git-exclude
@@ -79,7 +79,7 @@ __pycache__/
 !.gitmodules
 !.golangci.yaml
 !.golangci.yml
-!.helix/
+!.mitos/
 !.helmignore
 !.husky/
 !.isort.cfg

@@ -20,6 +20,7 @@ eval "$(~/.local/bin/mise activate bash)" # Reactivate mise for usage
 # --- Install Required Tools
 mise use -g \
   helix \
+  github:mitos-editor/mitos \
   aqua:neovim/neovim \
   lazygit \
   yazi \

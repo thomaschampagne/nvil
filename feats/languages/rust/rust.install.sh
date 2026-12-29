@@ -29,8 +29,8 @@ cargo install cargo-xwin --locked
 rm -rf "${CARGO_HOME:-$HOME/.cargo}/registry" "${CARGO_HOME:-$HOME/.cargo}/git"
 mise prune --yes && mise cache clean
 
-# Helix language config
-cat >> ~/.config/helix/languages.toml << 'EOF'
+# Mitos language config
+cat >> ~/.config/mitos/languages.toml << 'EOF'
 [[language]]
 name = "rust"
 auto-format = true

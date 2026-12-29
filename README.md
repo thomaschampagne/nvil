@@ -88,7 +88,7 @@ You're in a fully configured dev environment. See [Usage](#usage) for details.
 
 ## Features
 
-- **Terminal-first workspace** - ZSH, Zellij multiplexer, Helix/Neovim, Yazi file manager, and keyboard-driven tools out of the box
+- **Terminal-first workspace** - ZSH, Zellij multiplexer, Mitos/Neovim, Yazi file manager, and keyboard-driven tools out of the box
 - **Pre-built images** - No waiting for container builds; pull `ghcr.io/thomaschampagne/nvil-core` or `nvil-full` and go
 - **Cross-project workspace** - Mount your entire projects directory, not just one repo at a time
 - **Extensible via "feats"** - Add languages, runtimes, and tools via `dnf`, [mise](https://mise.jdx.dev/), or [Homebrew](https://brew.sh/)
@@ -168,7 +168,7 @@ If a variable is left unset, the compose file falls back to `nvil` for
 | `NVIL_HOME_DATA_NAME`   | `nvil-sample-home-data`                    | Name of the volume holding your home directory     |
 | `NVIL_GIT_USER_NAME`    | `Smith Black`                              | Git user name                                      |
 | `NVIL_GIT_USER_EMAIL`   | `smith.black@dev.local`                    | Git user email                                     |
-| `NVIL_DEFAULT_EDITOR`   | `hx`                                       | Default editor (`hx`, `nvim`, etc.)                |
+| `NVIL_DEFAULT_EDITOR`   | `ms`                                       | Default editor (`ms`, `nvim`, etc.)                |
 | `NVIL_SSH_ENABLED`      | `true`                                     | Start the SSH server (dropbear) at container start |
 | `NVIL_SSH_PUBLIC_KEY`   | `~/.ssh/id_ed25519.pub`                    | Public key mounted as `~/.ssh/authorized_keys`     |
 | `TZ`                    | `Europe/Paris`                             | Timezone                                           |
@@ -293,7 +293,7 @@ nvil --list
 | pick   | development     | [hyperfine](https://github.com/sharkdp/hyperfine) | 2.0.0           | A command-line benchmarking tool                                       | Apache-2.0      | mise       |
 | pick   | development     | [just](https://github.com/casey/just) | 1.60.0          | Just a command runner                                                  | CC0-1.0         | mise       |
 | pick   | development     | [miniserve](https://github.com/svenstaro/miniserve) | 0.35.0          | For when you really just want to serve some files over HTTP right now  | MIT             | mise       |
-| pick   | development     | [mitos](https://github.com/mitos-editor/mitos) | 0.3.0           | Fast and minimal modal text editor (Helix fork)                        | MPL-2.0         | mise       |
+| core   | development     | [mitos](https://github.com/mitos-editor/mitos) | 0.3.0           | Fast and minimal modal text editor (Helix fork)                        | MPL-2.0         | mise       |
 | pick   | development     | [serpl](https://github.com/yassinebridi/serpl) | 0.3.11          | A simple terminal UI for search and replace, ala VS Code               | MIT             | mise       |
 | pick   | development     | [tokei](https://github.com/XAMPPRocky/tokei) | 15.0.0          | A program that displays statistics about your code                     | Apache-2.0      | brew       |
 | pick   | development     | [tuicr](https://github.com/agavra/tuicr) | 0.31.0          | Terminal UI for code review with vim keybindings and GitHub PR integration | MIT             | mise       |
