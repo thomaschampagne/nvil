@@ -284,7 +284,7 @@ nvil --list
 | core   | system          | [xclip](https://github.com/astrand/xclip) | 0.13            | Command line interface to X selections (clipboard)                     | GPL-2.0         | dnf        |
 | core   | system          | [xsel](https://github.com/kfish/xsel) | 1.2.1           | Access X clipboard from the command line                               | GPL-2.0         | dnf        |
 | core   | system          | [yq](https://github.com/mikefarah/yq) | 4.53.3          | Lightweight and portable command-line YAML processor                   | MIT             | dnf        |
-| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.15         | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
+| pick   | ai              | [oh-my-pi](https://github.com/can1357/oh-my-pi) | 19.8.16         | Coding agent with the IDE wired in (fork of Pi)                        | MIT             | mise       |
 | pick   | ai              | [opencode](https://github.com/anomalyco/opencode) | 2.6.7           | AI coding assistant for the terminal                                   | MIT             | mise       |
 | pick   | ai              | [rtk](https://github.com/rtk-ai/rtk) | 1.4.0           | Terminal AI coding assistant                                           | MIT             | mise       |
 | pick   | backups         | [restic](https://github.com/restic/restic) | 0.20.0          | Fast, secure, efficient backup program                                 | BSD-2-Clause    | mise       |
@@ -338,7 +338,7 @@ nvil --list
 | pick   | shell           | [agg](https://github.com/asciinema/agg) | 1.9.0           | Asciicast to GIF converter                                             | GPL-3.0         | mise       |
 | pick   | shell           | [asciinema](https://github.com/asciinema/asciinema) | 3.2.1           | Terminal session recorder, streamer and player                         | GPL-3.0         | mise       |
 | pick   | shell           | [chezmoi](https://github.com/twpayne/chezmoi) | 2.75.0          | Manage your dotfiles across multiple diverse machines, securely        | MIT             | mise       |
-| pick   | shell           | [glow](https://github.com/charmbracelet/glow) | 3.1.0           | Render markdown on the CLI, with pizzazz                               | MIT             | mise       |
+| pick   | shell           | [glow](https://github.com/charmbracelet/glow) | 3.1.1           | Render markdown on the CLI, with pizzazz                               | MIT             | mise       |
 | pick   | shell           | [grex](https://github.com/pemistahl/grex) | 1.4.6           | A command-line tool for generating regular expressions from test cases | Apache-2.0      | mise       |
 | pick   | shell           | [lnav](https://github.com/tstack/lnav) | 0.14.1          | Log file navigator with format detection and color-coded output        | BSD-2-Clause    | mise       |
 | pick   | shell           | [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh) | 33.6.1          | The most customisable and low-latency cross platform/shell prompt renderer | MIT             | mise       |
